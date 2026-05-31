@@ -1,0 +1,8 @@
+{
+  "chainId": 5042002,
+  "rpc": "https://rpc.testnet.arc.network",
+  "contract": "ArcSessionProofAgent",
+  "address": "0x571068C6fc9a98fF93083D0346fA9467dcBE73c9",
+  "txHash": "0x5a3aeb542ede0d3c7349a061f9e82b974eb97e36292f2c6f6965bf1002d47af0",
+  "deployer": "0xF226712E3Bb91156E985eb995E1ae524Ca8896EC"
+}
